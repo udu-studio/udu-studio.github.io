@@ -42,28 +42,22 @@
             </div>
         
             <div class="app-grid">
-        
-                <article class="app-item">
+
+                <article class="app-item" data-app="nimbo">
                     <img src="assets/icons/nimbo.png" alt="Nimbo application icon">
                     <h3>Nimbo</h3>
                 </article>
-        
-                <article class="app-item">
+
+                <article class="app-item" data-app="apriselle">
                     <img src="assets/icons/apriselle.png" alt="Apriselle application icon">
                     <h3>Apriselle</h3>
                 </article>
-        
-                <article class="app-item">
-                    <img src="assets/icons/clave.png" alt="Clave application icon">
-                    <h3>Clave</h3>
-                    <p>In development</p>
-                </article>
 
-                <article class="app-item">
+                <article class="app-item" data-app="keyness">
                     <img src="assets/icons/keyness.webp" alt="Keyness application icon">
                     <h3>Keyness</h3>
                 </article>
-        
+
             </div>
         </section>
         
@@ -82,6 +76,14 @@
             <p>We'd love to hear from you.</p>
 			<a href="mailto:hello.udustudio@gmail.com">Contact UDU Studio →</a>
         </section>
+
+        <div class="app-modal" id="app-modal" aria-hidden="true">
+            <div class="app-modal-overlay" data-close-modal></div>
+            <div class="app-modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <button class="app-modal-close" type="button" data-close-modal aria-label="Close">&times;</button>
+                <div id="modal-body"></div>
+            </div>
+        </div>
     </main>
 
     <footer>
