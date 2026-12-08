@@ -35,7 +35,7 @@ const appDetails = {
             "Caps Lock and Num Lock notifications",
             "Native GNOME Shell integration",
             "Lightweight and runs locally",
-            "Ubuntu 26.04 LTS and GNOME Shell 50"
+            "Debian 13 and Ubuntu 26.04 LTS"
         ],
         screenshots: [
             "assets/screenshots/Screenshot From 2026-12-06 01-19-27.png",
@@ -48,7 +48,7 @@ const appDetails = {
             "sudo apt update",
             "sudo apt install keyness"
         ].join("\n"),
-        debUrl: "https://udu-studio.github.io/apt.udu.software/pool/main/k/keyness/keyness_0.1.1_all.deb"
+        debUrl: "https://udu-studio.github.io/apt.udu.software/pool/main/k/keyness/keyness_0.1.3_all.deb"
     }
 };
 
